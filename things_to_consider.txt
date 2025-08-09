@@ -1,0 +1,13 @@
+
+import os
+print(os.getcwd())
+
+
+Major differences between Python 2 and Python 3
+
+# Python 2
+print "hello, world!"
+
+# Python 3
+print("hello, world!")
+
